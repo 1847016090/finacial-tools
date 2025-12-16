@@ -73,12 +73,12 @@
 }
 
 .data-table td.positive {
-  color: #10b981;
+  color: #ef4444; /* 红色代表涨 */
   font-weight: 500;
 }
 
 .data-table td.negative {
-  color: #ef4444;
+  color: #10b981; /* 绿色代表跌 */
   font-weight: 500;
 }
 

@@ -42,11 +42,11 @@
 }
 
 .stat-value.positive {
-  color: #10b981;
+  color: #ef4444; /* 红色代表涨 */
 }
 
 .stat-value.negative {
-  color: #ef4444;
+  color: #10b981; /* 绿色代表跌 */
 }
 
 @media (max-width: 768px) {

@@ -1,24 +1,37 @@
 {
-  "name": "etf-data-fetcher",
+  "name": "etf-data-viewer",
   "version": "1.0.0",
-  "description": "获取中证2000ETF (563300) 历史数据工具",
-  "main": "fetch_etf_data.js",
+  "description": "中证2000ETF (563300) 历史数据获取和可视化工具",
+  "type": "module",
   "scripts": {
-    "start": "node fetch_etf_data.js",
-    "test": "node example_usage.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch_etf_data.js"
   },
   "keywords": [
     "etf",
     "finance",
     "data",
-    "563300"
+    "563300",
+    "visualization"
   ],
   "author": "",
   "license": "MIT",
   "dependencies": {
     "axios": "^1.6.0",
     "xlsx": "^0.18.5",
-    "dayjs": "^1.11.10"
+    "dayjs": "^1.11.10",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.10.3",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^4.5.0"
   }
 }
 
